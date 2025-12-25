@@ -1,16 +1,24 @@
 ﻿namespace ConsoleApp2
 {
-    class Program
+    namespace ConsoleApp2
     {
-        static void Main(string[] args)
+        class Program
         {
-            Beverage tea = new Tea();
-            tea.PrepareRecipe();
+            static void Main(string[] args)
+            {
+                Beverage tea = new Tea();
+                tea.PrepareRecipe();
 
-            Console.WriteLine();
+                Console.WriteLine();
 
-            Beverage coffee = new Coffee();
-            coffee.PrepareRecipe();
+                Beverage coffee = new Coffee();
+                coffee.PrepareRecipe();
+
+                Console.WriteLine();
+
+                Beverage cocktail = new Cocktail();
+                cocktail.PrepareRecipe();
+            }
         }
     }
 }
