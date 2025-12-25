@@ -11,6 +11,10 @@
 
             Beverage coffee = new Coffee();
             coffee.PrepareRecipe();
+
+            Beverage cocktail = new Cocktail();    
+            cocktail.PrepareRecipe();              
+            Console.WriteLine();
         }
     }
 }
